@@ -1,33 +1,30 @@
-[app]
-overall = { bg = "#FFFCF0" }
-
 [mgr]
-cwd = { fg = "#100F0F", bold = true }
+cwd = { fg = "#008c99" }
 
-find_keyword = { fg = "#24837B", reversed = true }
-find_position = { fg = "#24837B", bold = true, italic = true }
+find_keyword = { bold = true, fg = "#008b0c" }
+find_position = { fg = "#16181a" }
 
-marker_copied = { fg = "#66800B", bg = "#66800B" }
-marker_cut = { fg = "#AF3029", bg = "#AF3029" }
+marker_copied = { bg = "#997b00", fg = "#997b00" }
+marker_cut = { bg = "#d11500", fg = "#d11500" }
 marker_marked = { fg = "#5ABDAC", bg = "#5ABDAC" }
-marker_selected = { fg = "#24837B", bg = "#24837B" }
+marker_selected = { bg = "#acacac", fg = "#008b0c" }
 
-count_copied = { fg = "#66800B", bold = true, reversed = true }
-count_cut = { fg = "#AF3029", bold = true, reversed = true }
-count_selected = { fg = "#24837B", bold = true, reversed = true }
+count_copied = { bg = "#997b00", fg = "#ffffff" }
+count_cut = { bg = "#d11500", fg = "#ffffff" }
+count_selected = { bg = "#008b0c", fg = "#ffffff" }
 
 border_symbol = "│"
 border_style = { fg = "#E6E4D9" }
 
 [indicator]
 parent = { underline = true }
-current = { fg = "#100F0F", bg = "#E6E4D9" }
-preview = { underline = true }
+current = { bg = "#7b8496", bold = true, fg = "#16181a" }
+preview = { bg = "#acacac", bold = true, fg = "#16181a" }
 padding = { open = "█", close = "█" }
 
 [tabs]
-active = { fg = "#100F0F", bg = "#CECDC3", bold = true }
-inactive = { fg = "#6F6E69", bg = "#E6E4D9" }
+active = { bg = "#0057d1", fg = "#ffffff" }
+inactive = { bg = "#acacac", fg = "#16181a" }
 sep_inner = { open = "", close = "" }
 sep_outer = { open = "", close = "" }
 
@@ -112,52 +109,21 @@ hovered = { bg = "#E6E4D9" }
 
 [filetype]
 rules = [
-  { mime = "inode/empty", fg = "#B7B5AC" },
-
-  { url = "*", is = "orphan", fg = "#B7B5AC" },
-  { url = "*/", is = "orphan", fg = "#B7B5AC" },
-  { url = "*", is = "link", fg = "#24837B" },
-  { url = "*/", is = "link", fg = "#24837B" },
-  { url = "*", is = "block", fg = "#100F0F" },
-  { url = "*", is = "char", fg = "#100F0F" },
-  { url = "*", is = "fifo", fg = "#A02F6F" },
-  { url = "*", is = "sock", fg = "#A02F6F" },
-  { url = "*", is = "sticky", fg = "#100F0F" },
-  { url = "*", is = "dummy", fg = "#B7B5AC" },
-
-  { url = "*/", fg = "#100F0F" },
-  { url = "*", is = "exec", fg = "#66800B" },
-  { url = "*", fg = "#6F6E69" }
-]
-
-[icon]
-dirs = [
-  { name = ".config", text = "", fg = "#24837B" },
-  { name = ".git", text = "", fg = "#24837B" },
-  { name = ".github", text = "", fg = "#24837B" },
-  { name = ".npm", text = "", fg = "#24837B" },
-  { name = "Desktop", text = "", fg = "#24837B" },
-  { name = "Development", text = "", fg = "#24837B" },
-  { name = "Documents", text = "", fg = "#24837B" },
-  { name = "Downloads", text = "", fg = "#24837B" },
-  { name = "Library", text = "", fg = "#24837B" },
-  { name = "Movies", text = "", fg = "#24837B" },
-  { name = "Music", text = "", fg = "#24837B" },
-  { name = "Pictures", text = "", fg = "#24837B" },
-  { name = "Public", text = "", fg = "#24837B" },
-  { name = "Videos", text = "", fg = "#24837B" }
-]
-conds = [
-  { if = "orphan", text = "", fg = "#B7B5AC" },
-  { if = "link", text = "", fg = "#24837B" },
-  { if = "block", text = "", fg = "#100F0F" },
-  { if = "char", text = "", fg = "#100F0F" },
-  { if = "fifo", text = "", fg = "#A02F6F" },
-  { if = "sock", text = "", fg = "#A02F6F" },
-  { if = "sticky", text = "", fg = "#100F0F" },
-  { if = "dummy", text = "", fg = "#B7B5AC" },
-
-  { if = "dir", text = "", fg = "#24837B" },
-  { if = "exec", text = "", fg = "#66800B" },
-  { if = "!dir", text = "", fg = "#6F6E69" }
+  { fg = "#008c99", mime = "image/*" },
+  { fg = "#997b00", mime = "video/*" },
+  { fg = "#997b00", mime = "audio/*" },
+  { fg = "#a018ff", mime = "application/zip" },
+  { fg = "#a018ff", mime = "application/gzip" },
+  { fg = "#a018ff", mime = "application/x-tar" },
+  { fg = "#a018ff", mime = "application/x-bzip" },
+  { fg = "#a018ff", mime = "application/x-bzip2" },
+  { fg = "#a018ff", mime = "application/x-7z-compressed" },
+  { fg = "#a018ff", mime = "application/x-rar" },
+  { fg = "#a018ff", mime = "application/xz" },
+  { fg = "#008b0c", mime = "application/doc" },
+  { fg = "#008b0c", mime = "application/pdf" },
+  { fg = "#008b0c", mime = "application/rtf" },
+  { fg = "#008b0c", mime = "application/vnd.*" },
+  { bold = true, fg = "#0057d1", mime = "inode/directory" },
+  { fg = "#16181a", mime = "*" },
 ]
