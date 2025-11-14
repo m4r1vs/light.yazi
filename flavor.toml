@@ -14,7 +14,7 @@ count_cut = { bg = "#d11500", fg = "#ffffff" }
 count_selected = { bg = "#008b0c", fg = "#ffffff" }
 
 border_symbol = "│"
-border_style = { fg = "#E6E4D9" }
+border_style = { fg = "#383631" }
 
 [indicator]
 parent = { underline = true }
